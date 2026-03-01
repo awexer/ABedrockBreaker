@@ -1,0 +1,12 @@
+name: ABedrockBreaker
+version: '${version}'
+main: com.awexer.abedrockbreaker.ABedrockBreaker
+api-version: '1.16'
+soft-depend:
+  - "PlaceholderAPI"
+commands:
+  abedrockbreaker:
+    aliases:
+      - "bedrock-breakers"
+      - "bbreakers"
+      - "abreakers"

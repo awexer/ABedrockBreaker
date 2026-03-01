@@ -1,0 +1,35 @@
+items:
+  example-breaker: # Example breaker 1
+    material: "DIAMOND_PICKAXE"
+    name: "&fBEDROCK&7-&8BREAKER"
+    drop-bedrock: false # Will bedrock fall to the ground when broken by a breaker?
+    max_uses: 3 # How many times can a player use this breaker on bedrock before it breaks? Set -1 to disable
+    update: true # Should the item be updated when used(lore & name)?
+    lore:
+      - "&fUse &6RMB&f on &8BEDROCK"
+      - "&fTo break it!"
+      - "&fUses left: &6%uses%/%maxUses%"
+    enchantments:
+      - "MENDING;1"
+    item-flags:
+      - "HIDE_ENCHANTS"
+    unbreakable: true
+    effects:
+      example-sound:
+        location: "BLOCK" # PLAYER/BLOCK
+        type: "SOUND" # PARTICLE/SOUND
+        data:
+          sound: "ENTITY_VILLAGER_YES"
+          volume: 1
+          pitch: 1
+      example-effect:
+        location: "BLOCK" # PLAYER/BLOCK
+        type: "PARTICLE" # PARTICLE/SOUND
+        data:
+          particle: "VILLAGER_HAPPY"
+          count: 100
+          speed: 0
+          offset:
+            x: 0.5
+            y: 0.5
+            z: 0.5

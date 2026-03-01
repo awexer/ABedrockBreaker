@@ -1,0 +1,12 @@
+settings:
+  messages:
+    no-perm: "&#FF0000You don't have permission to do this!"
+    only-player: "&#FF0000Only players can do this!"
+    usage: "&#FF0000Invalid usage! Try /%alias% get/give/reload <id> [player]!"
+    bad-item: "&#FF0000Couldn't find item %id%!"
+    bad-player: "&#FF0000Couldn't find player %player%!"
+    offline-player: "&#FF0000Player %player% is currently offline!"
+    full-inventory: "&#FFFF00Your inventory was full so %id% dropped out next to you!"
+    breaker-give: "&#00FF00You've successfully given %id% to %player%!"
+    breaker-receive: "&#00FF00You've received %id%!"
+    reloaded: "&#00FF00Config was successfully reloaded!(%time% ms.)"
